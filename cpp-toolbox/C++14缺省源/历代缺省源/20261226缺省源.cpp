@@ -1,11 +1,9 @@
 #include<type_traits>
 #include<algorithm>
-#include<iostream>
 #include<cstring>
 #include<cstdio>
 #include<chrono>
 #include<random>
-#include<ctime>
 
 using i64=long long;
 using ui64=unsigned long long;
@@ -71,7 +69,6 @@ namespace FastIO{
 	}
 }
 //using namespace FastIO;
-//using namespace std;
 int main(){
 //	int n=FastIO::re<int>();
 //	FastIO::wr(n);
