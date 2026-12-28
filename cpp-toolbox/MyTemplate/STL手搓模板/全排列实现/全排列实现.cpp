@@ -29,7 +29,7 @@ namespace FastIO{
 	template<typename W>
 	typename std::enable_if<std::is_integral<W>::value>::type
 	wr(W n){
-		ui64 u=n<0? (putchar('-'),-(ui64)n):(ui64)n;
+		ui64 u=n<0? (putchar('-'),(ui64)(-n)):(ui64)n;
 		char a[50];
 		int top=0;
 		do{
